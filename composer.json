@@ -12,10 +12,13 @@
     ],
     "require": {
         "php": "^8.3",
-        "conduit-ui/connector": "^1.0.1"
+        "conduit-ui/connector": "^1.0.1",
+        "illuminate/collections": "^12.43|^13.0",
+        "illuminate/support": "^12.43|^13.0",
+        "nesbot/carbon": "^3.8.4",
+        "saloonphp/saloon": "^4.0"
     },
     "require-dev": {
-        "illuminate/support": "^12.43|^13.0",
         "laravel/pint": "^1.0",
         "pestphp/pest": "^3.0",
         "phpstan/extension-installer": "*",
